@@ -1,0 +1,26 @@
+name: Algo falla
+description: Cuenta qué pasó para poder arreglarlo
+body:
+  - type: markdown
+    attributes:
+      value: Esta página es pública. No pongas conversaciones, contraseñas ni datos personales.
+  - type: textarea
+    id: que
+    attributes:
+      label: ¿Qué estabas haciendo y qué pasó?
+      placeholder: Le pedí… y Hugo…
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Hugo
+      description: Está en Ajustes, en Versión
+      placeholder: 1.3.0
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Tu Mac
+      placeholder: MacBook Air M1, 8 GB, macOS 14
